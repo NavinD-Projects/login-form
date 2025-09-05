@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <form id="loginform">
+    <h1>Login</h1>
+    <p class="emailerr"></p>
+    <div id="mailbox">
+      <label for="email"> Email</label>
+      <input type="email" id="email" class="field">
+    </div>
+    <div id="passbox">
+      <label for="password">Password</label>
+      <div id="pass-icon">
+        <input type="password" id="password" class="field">
+        <i class="fa-solid fa-eye"></i>
+      </div>
+      <p class="hint">Eight or more characters, Must contain lowercase, uppercase, and one number</p>
+    </div>
+    <button type="submit" id="submit">Sign in</button>
+    <div id="error"></div>
+  </form>
+</body>
+
+</html>
